@@ -1,0 +1,4 @@
+# Le site est déjà construit : Netlify publie simplement le dossier "site".
+[build]
+  publish = "site"
+  command = ""
